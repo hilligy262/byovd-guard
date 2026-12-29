@@ -2,9 +2,9 @@
 
 **Real-time Windows defensive monitor built to detect, audit, and block Bring Your Own Vulnerable Driver (BYOVD) attacks.**
 
-[![Download PS1](https://shields.io)](https://github.com)
-[![Download MSI](https://shields.io)](https://github.com)
-[![Release](https://shields.io)](https://github.com)
+[![Download PS1](https://shields.io)](https://github.com/hilligy262/byovd-guard/releases/download/v1.0.0/install.ps1)
+[![Download MSI](https://shields.io)](https://github.com/hilligy262/byovd-guard/releases/download/v1.0.0/byovd-guard-x64.msi)
+[![Release](https://shields.io)](https://github.com/hilligy262/byovd-guard/releases)
 
 ---
 
